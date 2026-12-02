@@ -4,6 +4,11 @@ https://developer.hashicorp.com/terraform/install
 https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html                 (msi installer for all user for windows)
 https://github.com/DevSecOpsG/terraformcode
 
+git clone https://github.com/DevSecOpsG/terraformcode.git
+
+
+
+
 
 
 
