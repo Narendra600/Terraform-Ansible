@@ -17,3 +17,35 @@ Practical session - The instructor demonstrated how to create an IAM user named 
 Exam tip - Terraform certification allows open-book style reference to the official registry documentation.
 
 The session ended with students setting up their environments in preparation for hands-on Terraform practice in upcoming classes.
+
+
+
+
+Here is the explanation by Vikas on prerequisites for Terraform and AWS EC2 machine creation:
+
+Terraform Software Installation
+Download the Terraform software (around 34.8 MB) and install it. For Windows users, create a bin folder and paste the Terraform executable inside it. Then add the bin path to environment variables.
+
+AWS Account
+You must have an active AWS account. Without it, you cannot proceed with any practical work.
+
+AWS CLI Installation
+Download and install AWS CLI. For Windows, use the MSI installer. For Mac and Linux, use the respective scripts or commands available on the official AWS page.
+
+IAM User Creation
+Log in to AWS Console, go to IAM, and create a new user (example: terraform-user). Add this user to an Admin group with Administrator Access policy attached.
+
+Access Key and Secret Key
+After creating the IAM user, go to the user details, create an Access Key (choose CLI option), and download the CSV file containing the Access Key and Secret Key.
+
+AWS Configure Command
+Open your terminal or command prompt and run the command: aws configure
+Then provide:
+
+AWS Access Key ID
+AWS Secret Access Key
+Default region (you can press Enter for default, which is us-east-1 / Virginia)
+Default output format (press Enter for default)
+Code / Repository
+Clone or download the Terraform code repository shared by Vikas. Navigate to the relevant folder (example: create-user folder) using the terminal.
+Vikas also explained that you do not need to write all configuration details manually. Terraform takes default values for things like instance type, security group, AMI, etc., if you do not specify them explicitly, just like AWS Console does when you launch an instance with minimal clicks. The main idea is that Terraform automates infrastructure creation, reduces manual effort, maintains consistency, and keeps everything in code for easy tracking and reuse.
