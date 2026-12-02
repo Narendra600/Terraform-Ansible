@@ -49,3 +49,20 @@ Default output format (press Enter for default)
 Code / Repository
 Clone or download the Terraform code repository shared by Vikas. Navigate to the relevant folder (example: create-user folder) using the terminal.
 Vikas also explained that you do not need to write all configuration details manually. Terraform takes default values for things like instance type, security group, AMI, etc., if you do not specify them explicitly, just like AWS Console does when you launch an instance with minimal clicks. The main idea is that Terraform automates infrastructure creation, reduces manual effort, maintains consistency, and keeps everything in code for easy tracking and reuse.
+
+
+
+
+
+Here is a short explanation of the three Terraform commands as explained by Vikas in the session:
+
+Terraform Init:
+This is the first command you run. It initializes the setup by downloading the required provider plugins. For example, if your code mentions AWS as the provider, Terraform will download the AWS-related plugin/software into a hidden folder called .terraform. It also locks the configuration file so no unintended changes happen. Vikas ran this command and showed how the AWS provider plugin got downloaded because the code mentioned AWS as the provider.
+
+Terraform Plan:
+This command is run after init. It shows you what Terraform is going to do before actually doing it. It reads your code, checks the current state of your infrastructure, and prepares a plan. It also creates or updates a state file that logs the current situation. Vikas described it as the planning stage where Terraform figures out what needs to be created, changed, or destroyed.
+
+Terraform Apply:
+This is the final command that actually executes the plan and creates the real infrastructure or resources. Vikas demonstrated this by running apply to create an IAM user named Nilesh in AWS. Before completing the action, it asks for a confirmation (yes/no). Once confirmed, the resource gets created. Vikas showed that it took only about 2 seconds to create the IAM user after pressing yes.
+
+In short, Init sets up the environment, Plan previews the changes, and Apply makes those changes happen in the real cloud environment.
