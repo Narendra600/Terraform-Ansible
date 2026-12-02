@@ -1,1 +1,19 @@
+Here is a summary of the session:
 
+The session was part of Batch-45 and focused on Terraform and its role in DevOps. The instructor, Vikas, covered the following key topics:
+
+Why Python and manual scripts are not ideal for automation - issues with tracking logs, login into servers, and repeatability.
+
+Terraform vs Ansible - Terraform is used for infrastructure creation (EC2, S3, networking, databases, IAM, etc.), while Ansible is used for configuration management, installing packages, deploying applications, and repeated automation tasks. Terraform destroys and recreates infrastructure when changes are made, making it unsuitable for small configuration changes.
+
+IAC (Infrastructure as Code) - Managing IT infrastructure using configuration files or code. Benefits include speed, consistency, cost savings, reduced manual errors, and version control.
+
+Terraform background - Developed by HashiCorp in 2014, it uses HCL (HashiCorp Configuration Language), also referred to as SCL in the session. It supports over 7,000 providers including AWS, GCP, and Azure. It is the leading IAC tool used by approximately 90% of companies.
+
+When to use which tool - Terraform is best for hybrid or multi-cloud setups. CloudFormation is AWS-specific. ARM templates are Azure-specific. Ansible is best for software configuration tasks.
+
+Practical session - The instructor demonstrated how to create an IAM user named "Terraform" in AWS, add it to an admin group, and explained that access keys and secret keys are needed for Terraform to communicate with AWS. Students were also guided to download and install Terraform software and AWS CLI on their local machines.
+
+Exam tip - Terraform certification allows open-book style reference to the official registry documentation.
+
+The session ended with students setting up their environments in preparation for hands-on Terraform practice in upcoming classes.
