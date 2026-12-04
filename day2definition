@@ -1,0 +1,29 @@
+Here is a summary of the session:
+
+The session began with students sharing what they practiced after the last class. Shubham created a Lambda function using Terraform, covering IAM role creation, runtime environment (Node.js), and environment variables. Abhishek created and destroyed an S3 bucket. Rajveer created a VPC with subnets and also explored Terraform version migration.
+
+The instructor then introduced the main topic: Three-Tier Architecture on AWS using Terraform. He explained the three layers: Presentation Layer (web/front-end), Application Layer (middleware/business logic), and Database Layer. He used a real-world website example to illustrate how each layer works and interacts. He also distinguished between monolithic and microservices architecture, noting that microservices are associated with Kubernetes.
+
+The instructor then discussed key Terraform concepts through a Q&A format with students:
+
+Provider: Connects Terraform to a cloud platform like AWS, GCP, or Azure by enabling provider plugins.
+
+Resources: The actual cloud components to be created, such as EC2, S3, VPC, etc.
+
+Variables: Used to pass dynamic values so the same code can be reused with different inputs.
+
+Output: Displays information about created infrastructure, such as IP addresses or URLs, on the terminal.
+
+State File: Maintains the current memory of deployed infrastructure. It has two parts, the main state file and a backup. It is recommended to store it in a remote backend.
+
+Modules: Reusable collections of Terraform configuration files that can be used across teams and environments.
+
+Data Source: The location reference from where a module's code is picked up.
+
+Workspace: Used to manage different environments like dev, QA, and production using the same code.
+
+Dependency Graph: Automatically determined by Terraform to decide the order in which resources should be created.
+
+CLI Commands covered included terraform init (sets up working directory and downloads plugins), terraform validate (checks syntax), terraform fmt (formats code), terraform plan (verifies and previews changes, also creates state file), terraform apply (executes and provisions infrastructure), and terraform destroy (removes created resources).
+
+The session concluded with the instructor emphasizing the importance of hands-on practice to build confidence for real-time work and interviews.
