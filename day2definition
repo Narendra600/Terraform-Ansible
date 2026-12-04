@@ -27,3 +27,28 @@ Dependency Graph: Automatically determined by Terraform to decide the order in w
 CLI Commands covered included terraform init (sets up working directory and downloads plugins), terraform validate (checks syntax), terraform fmt (formats code), terraform plan (verifies and previews changes, also creates state file), terraform apply (executes and provisions infrastructure), and terraform destroy (removes created resources).
 
 The session concluded with the instructor emphasizing the importance of hands-on practice to build confidence for real-time work and interviews.
+
+
+
+
+
+
+Here is a summary of the practical session covered by Vikas in approximately the last 20 minutes of the session:
+
+Code Download and Setup
+Vikas shared a GitHub URL and asked students to clone the three-tier architecture project code onto their remote machines (not local machines). After cloning, they navigated into the project folder and explored the files inside.
+
+Understanding the File Structure
+Vikas explained that in real-time projects, code is separated into multiple files like main.tf, provider.tf, variables.tf, output.tf, and modules. The main.tf file calls different modules such as auto-scaling, database, and networking by referencing their source locations.
+
+Terraform Init Command
+Vikas ran the "terraform init" command. This initialized the backend, downloaded all module dependencies, and installed provider plugins. A hidden folder called .terraform was created containing all downloaded modules and provider plugins (around 850 MB of data).
+
+Terraform Validate Command
+After init, Vikas ran "terraform validate" to check the syntax of the code. Some students got a success result, while others got errors. Vikas intentionally kept errors in the code and told students they must fix the errors themselves, as this is important for real-time work and interviews. He gave a hint about using the "terraform fmt" command to help fix formatting issues.
+
+Terraform FMT Command
+Vikas briefly demonstrated the "terraform fmt" command, which automatically formats the Terraform code files. After running it, some files like output.tf were reformatted.
+
+Key Points Emphasized
+Students who got a successful validate result were asked to proceed with terraform plan and then terraform apply. Students with errors were encouraged to debug and fix on their own. Vikas stressed that fixing errors independently is critical for interview readiness and real-time job performance.
