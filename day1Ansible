@@ -1,0 +1,25 @@
+Here is a summary of the last 35 minutes of the session:
+
+The session focused on introducing Ansible as an automation and configuration management tool. Vikas started by asking students about their weekend activities, where some shared that they practiced Kubernetes, replicated AWS setups on OCI, and implemented Docker, Kubernetes, and Grafana in office projects.
+
+The main teaching then began with Ansible. Vikas explained the core problem that Ansible solves: when you have hundreds or thousands of servers, manually logging into each one via SSH to install software or make configuration changes is time-consuming and error-prone. Ansible automates this process.
+
+Key points covered:
+
+Configuration Management: Ansible is primarily a configuration management tool that automates repeated activities across multiple servers.
+
+Agentless Architecture: One of Ansible's biggest advantages over tools like Chef and Puppet is that it does not require any agent to be installed on target machines. It works using SSH only, making it simpler and more efficient.
+
+YAML Language: Ansible code is written in YAML format, which is human-readable and easy to understand even for non-technical people.
+
+Ansible Architecture: The architecture has two main parts. The Master machine is where Ansible is installed and where playbooks and inventory files are stored. The Target machines are the servers on which tasks are performed.
+
+Key Components:
+Playbook: A YAML file where all instructions and commands are written, describing what tasks to perform on target machines.
+Inventory File: A host file that contains the IP addresses of all target machines where automation needs to be applied.
+
+Why Ansible over Chef and Puppet: Chef and Puppet require agents to be installed on each machine, which creates complexity. Ansible's agentless nature made it more popular, especially with the rise of containerization and Kubernetes where server and container counts increased significantly.
+
+Ansible has been in the market since 2012 and is considered a mature, widely adopted tool that appears frequently in job descriptions.
+
+Vikas also emphasized that students should practice speaking these definitions clearly, as communication skills are critical for job interviews.
