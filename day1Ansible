@@ -23,3 +23,22 @@ Why Ansible over Chef and Puppet: Chef and Puppet require agents to be installed
 Ansible has been in the market since 2012 and is considered a mature, widely adopted tool that appears frequently in job descriptions.
 
 Vikas also emphasized that students should practice speaking these definitions clearly, as communication skills are critical for job interviews.
+Here is a summary of the last 20 minutes of the session:
+
+The discussion focused on Ansible architecture and its key components. Vikas explained the two main parts of Ansible architecture - the Master machine and Target machines. The Master machine is where Ansible software is installed, and it contains all configurations, playbooks, and target machine information. Target machines are the servers where automation activities are performed.
+
+Key components discussed were:
+
+Playbook - A YAML file where all instructions and commands are written for what needs to be done on target machines.
+
+Inventory File - A host file where all target machine IP addresses or hostnames are mentioned. Vikas also discussed grouping servers in the inventory file, for example separating web servers, database servers, etc. either in a single file or separate files.
+
+CMDB (Configuration Management Database) - Similar to Terraform state file or Kubernetes etcd, it stores memory of all activities performed.
+
+Modules and Plugins - Ready-made tools available in Ansible.
+
+Vikas then explained the practical setup plan for the next day's class, which includes creating three containers, making one the Ansible master, setting up SSH connectivity between master and target machines, generating public/private keys, and executing playbooks.
+
+There was also a discussion about dynamic IP issues with Docker containers. Vikas mentioned they would use internal IPs obtained via the Docker inspect command for the demo. Mandhir suggested using dynamic DNS or reserved IPs as an enterprise-level solution, which Vikas acknowledged as a good interview-level answer.
+
+Towards the end, Vikas emphasized that students should practice explaining these concepts on their own, as being able to clearly communicate technical concepts is important for job interviews. The session concluded with Vikas announcing a short break before moving on to the Terraform topic.
