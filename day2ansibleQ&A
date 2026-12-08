@@ -1,0 +1,25 @@
+Here are Questions and Answers based on the last 50 minutes of the session:
+
+Q1: What is the purpose of the inventory file in Ansible?
+A1: The inventory file is used to manage and list all the target servers. Every server name must be written in this file. There is no alternative to this, and it is the main responsibility of a DevOps or automation engineer.
+
+Q2: How many containers were created and what were their names?
+A2: Three Ubuntu containers were created using Docker. One was named Ansible Master and the other two were named Target 1 and Target 2.
+
+Q3: Which software was installed inside the Ansible Master container?
+A3: Inside the Ansible Master, the following were installed: Python, VI editor, Ping utility, SSH, and Ansible itself. Ansible was installed because it is the control node.
+
+Q4: Which software was installed in the Target containers?
+A4: In the Target containers, Python, Ping, and SSH Server were installed. Ansible was NOT installed in the target machines, only in the master.
+
+Q5: Why was SSH Server installed in the Target containers?
+A5: SSH Server was installed because Ansible connects to target machines using SSH. The SSH service needs to be running on target machines so the master can communicate with them.
+
+Q6: What configuration change was made in the SSH config file of Target containers?
+A6: The file /etc/ssh/sshd_config was opened and two changes were made. First, Permit Root Login was uncommented and set to yes. Second, Password Authentication was enabled by removing the comment. This allows Ansible master to connect to target machines using root login.
+
+Q7: What was the issue found after configuring the Target container?
+A7: After configuration, when the SSH service status was checked, it was found that the SSHD service was not running. It was then manually started to make it active.
+
+Q8: Where is Ansible installed on the system?
+A8: Ansible is installed in the /etc/ansible location. Inside this directory, there is a configuration file which is initially empty but is used to configure Ansible settings.
