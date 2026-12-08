@@ -25,3 +25,45 @@ Install four required utilities: Python (Ansible dependency), VI editor, Ping ut
 Timezone Configuration: During SSH server installation, the system asked for timezone. Students selected Asia (option 5) and then Kolkata (option 43) to set the correct timezone.
 
 Clarifications: Vikas explained why these four utilities are necessary inside containers, since containers do not come with pre-installed software unlike VMs.
+
+
+
+Here is a step-by-step summary of the practical commands Vikas performed in the last ~20 minutes of the session:
+
+Step 1: Create 3 Docker Containers on Google Cloud VM
+
+First, a VM was created on Google Cloud with Ubuntu 24.04 LTS.
+Then logged into the VM and ran: sudo -i (to become root user)
+Ran apt update and apt install docker.io to install Docker.
+Verified with: docker -v (Vikas got version 29.1)
+Created 3 containers using docker run command with names: ansible-master, target1, target2 (interactive + detached + bash mode)
+Verified all 3 containers with: docker ps
+Step 2: Setup Ansible Master Container
+
+Entered Ansible master container using docker exec -it ansible-master bash
+Updated packages inside the container: apt update
+Installed 4 utilities: apt install python3 vim iputils-ping openssh-server
+During SSH install, selected timezone: 5 (Asia) then 43 (Kolkata)
+Added Ansible repository and updated software properties
+Installed Ansible: apt install ansible
+Verified with: ansible --version (got version 2.21)
+Ansible is installed at location: /etc/ansible
+Step 3: Setup Target Containers (Target 1 and Target 2)
+
+Exited master, entered target1: docker exec -it target1 bash
+Updated packages: apt update
+Installed Python, Ping, and SSH (no Ansible here): apt install python3 iputils-ping openssh-server
+Selected same timezone: 5 and 43
+Step 4: Enable Root Login in Target Containers
+
+Navigated to SSH config file: cd /etc/ssh, then opened: vi sshd_config
+Found the line "PermitRootLogin" and removed the comment (#), changed value to yes
+Also found "PasswordAuthentication" line and uncommented it, set to yes
+Saved the file with :wq
+This step needs to be done in each target container separately.
+Next planned steps (not yet completed in this session):
+
+Add target machine IPs to Ansible inventory file
+Check connectivity using ping
+Setup SSH key-based authentication
+Write and run Ansible playbook
