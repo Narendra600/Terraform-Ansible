@@ -67,3 +67,23 @@ Add target machine IPs to Ansible inventory file
 Check connectivity using ping
 Setup SSH key-based authentication
 Write and run Ansible playbook
+
+
+
+Here is a short summary of the last 20 minutes of the session:
+
+SSH Key Generation: Vikas generated SSH keys on the Ansible master machine. A public and private key pair was created. The public key was then copied to the target machine using the ssh-copy-id command. The password used was "admin". This was done to enable passwordless SSH authentication between master and target machines.
+
+Passwordless SSH Verification: After copying the key, Vikas verified that passwordless SSH connection was working by connecting from master to target without entering a password.
+
+NGINX Service Check on Target: Vikas checked the NGINX service status on the target machine and confirmed it was not installed yet.
+
+Creating the Ansible Playbook: Vikas created a YAML playbook file (named something like install_nginx.yaml) inside the Ansible master. The playbook contained instructions to install NGINX with the latest version on the target machine.
+
+Running the Playbook: The command "ansible-playbook" was used to run the playbook. Ansible connected to the target machine and installed NGINX successfully. The output showed "changed" status for the tasks.
+
+Idempotency Demo: Vikas re-ran the playbook and explained that since NGINX was already installed, no changes would be made. This demonstrated Ansible's idempotency concept.
+
+Adding a New IP and Error Demo: Vikas added a new IP address (172.17.0.4) to the host file which had no setup done. When the playbook was re-run, that machine showed "unreachable" error. This demonstrated what happens in real-time when connectivity or SSH setup is missing for a target machine.
+
+Key Takeaway: Vikas explained that in real environments, such unreachable errors occur due to missing SSH setup, wrong IP, or network/whitelisting issues, and engineers spend time troubleshooting these.
