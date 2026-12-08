@@ -23,3 +23,28 @@ A7: After configuration, when the SSH service status was checked, it was found t
 
 Q8: Where is Ansible installed on the system?
 A8: Ansible is installed in the /etc/ansible location. Inside this directory, there is a configuration file which is initially empty but is used to configure Ansible settings.
+
+
+
+Here are Q&A based on the last 20 minutes of the session:
+
+Q1: What command is used to check connectivity to all target machines in Ansible?
+A1: The command "ansible all -m ping" is used to check connectivity to all target machines listed in the inventory/hosts file. It will show which servers are reachable and which are not.
+
+Q2: What happened when a fourth IP address was added to the hosts file and the playbook was run?
+A2: The fourth machine showed as "unreachable" because SSH setup and key copying had not been done for that machine. This means proper SSH configuration and public key copying must be done for every target machine before running the playbook.
+
+Q3: What was the result of running the Ansible playbook for NGINX installation on the target machine?
+A3: NGINX was successfully installed on the target machine from the master machine using the playbook. When verified inside the target container, NGINX was found installed but not running, meaning a separate task is needed to start the service.
+
+Q4: What is idempotency in Ansible, and what happens if you run the playbook again after NGINX is already installed?
+A4: Idempotency means if the desired state is already satisfied, Ansible will not make any changes. If NGINX is already installed and you run the playbook again, it will show "changed=0" meaning no new changes were made.
+
+Q5: Where is the Ansible configuration and hosts file located inside the master container?
+A5: The Ansible configuration and hosts file are located at /etc/ansible/ directory inside the master container.
+
+Q6: What is the purpose of running "ssh-copy-id" command in this setup?
+A6: The ssh-copy-id command copies the public key from the master machine to the target machine. This enables passwordless SSH authentication, which is essential for Ansible to connect to multiple target machines without needing to enter passwords each time.
+
+Q7: What does "unreachable" error in Ansible playbook output indicate?
+A7: It indicates that Ansible could not establish SSH connectivity to that particular target machine, possibly due to missing SSH setup, wrong IP address, key not copied, or firewall/whitelisting issues.
