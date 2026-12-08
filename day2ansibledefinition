@@ -1,0 +1,27 @@
+Here is a step-by-step summary of the last 30 minutes of the session:
+
+Introduction and Overview: Vikas welcomed everyone and gave a quick 2-minute recap of Ansible theory from the previous session (Day 1). He explained why Ansible is needed - for automating tasks across 100+ servers, and confirmed it is agentless and uses YAML language. Ansible was released in 2012 and is considered a mature tool.
+
+Discussion on Inventory Management: Manoj Kumar raised a doubt about managing multiple servers. Vikas clarified that writing server names in an inventory file is mandatory and there is no alternative to it. This is a core responsibility of a DevOps/automation engineer.
+
+Setup Plan Explained: Vikas outlined the full Ansible setup steps:
+
+Create 3 Ubuntu containers (1 Ansible Master + 2 Target nodes) using Docker on Google Cloud VM
+Install Ansible and dependencies on the Master
+Configure SSH and enable root login on Target machines
+Add all target machines to the inventory file
+Check connectivity between Master and Targets
+Write and run Ansible Playbooks
+Google Cloud VM Creation: Vikas directed students to log in to their Google Cloud accounts and create a VM with Ubuntu 24.04 LTS. Students started creating their VMs.
+
+Docker Installation: After logging into the VM, students ran commands to update packages and install Docker. Docker version 29.1 was verified using the docker -v command.
+
+Docker Containers Created: Using Docker run commands, three containers were created - Ansible Master, Target 1, and Target 2. Students verified all three containers using docker ps command.
+
+Ansible Master Setup: Vikas entered the Ansible Master container and ran commands to:
+
+Update all packages inside the container
+Install four required utilities: Python (Ansible dependency), VI editor, Ping utility, and SSH server
+Timezone Configuration: During SSH server installation, the system asked for timezone. Students selected Asia (option 5) and then Kolkata (option 43) to set the correct timezone.
+
+Clarifications: Vikas explained why these four utilities are necessary inside containers, since containers do not come with pre-installed software unlike VMs.
