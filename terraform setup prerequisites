@@ -8,3 +8,13 @@ AWS Account	        Host the EC2 instance
 https://code.visualstudio.com/thank-you?dv=win64user&build=stable
 https://developer.hashicorp.com/terraform/install?utm_source=chatgpt.com#windows
 https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html?utm_source=chatgpt.com
+
+
+Step 4: Add Terraform to Windows PATH
+1. Click the Windows Start button.
+2. Search for Environment Variables.
+3. Click Edit the system environment variables.
+4. Click Environment Variables.
+5. Under System variables, select Path.
+6. Click Edit.
+7. Click New and add:
