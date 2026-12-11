@@ -21,3 +21,9 @@ Step 4: Add Terraform to Windows PATH
 
 AMD64 need to install for windows terraform
 c\bin and paste after extract
+
+
+: Install Terraform extension in VS Code
+1. Press Ctrl + Shift + X.
+2. Search for HashiCorp Terraform.
+3. Click Install.
