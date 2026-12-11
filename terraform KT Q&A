@@ -55,3 +55,23 @@ A: Use Terraform move command to rename resource without destroying existing inf
 
 Q10: How to manage large Terraform codebases?
 A: Use reusable modules, separate variable files for environments, and maintain organized directory structure with provider, variables, and resource files.
+
+
+
+Here is a short summary of the Boto3 practical session done by Vikas in the last 10 minutes:
+
+Vikas demonstrated a Boto3 Python automation script that he had already created and shared with the group. The key points were:
+
+Cloning the Code: Vikas asked students to clone the Git repository where he had uploaded the automation scripts. He encouraged everyone to clone and run the scripts on their own.
+
+Billing Automation Script: He showed a script that fetches the last 7 days of daily AWS billing/cost data. This helps monitor how much is being spent on the AWS account.
+
+EC2 Instance Management: He created an EC2 instance (named after a student "Raj") using the script to demonstrate automation. Then he showed how to stop that instance using a Python Boto3 script. The script asked for user input (type "stop") and then submitted the stop request to AWS. The instance was successfully stopped.
+
+Terminate/Destroy: He also mentioned that similarly a separate Python file can be created to terminate (destroy) an EC2 instance using Boto3.
+
+Other Scripts Available: Vikas mentioned he had created multiple different scripts including ones for RDS, billing, cost optimization audit, and cost by service.
+
+Real-time Use Case: He told students that in interviews, they can say "We use a Python Boto3 script to stop/terminate resources every Friday as part of cost optimization automation."
+
+The main message was that students should not just watch him run the scripts, but should themselves clone the repo, run the scripts, and practice. This is real-time automation experience they can mention in interviews.
