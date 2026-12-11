@@ -6,3 +6,5 @@ Terraform	          Create AWS infrastructure
 AWS CLI	            Connect to AWS
 AWS Account	        Host the EC2 instance
 https://code.visualstudio.com/thank-you?dv=win64user&build=stable
+https://developer.hashicorp.com/terraform/install?utm_source=chatgpt.com#windows
+https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html?utm_source=chatgpt.com
