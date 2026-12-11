@@ -18,3 +18,6 @@ Step 4: Add Terraform to Windows PATH
 5. Under System variables, select Path.
 6. Click Edit.
 7. Click New and add:
+
+AMD64 need to install for windows terraform
+c\bin and paste after extract
