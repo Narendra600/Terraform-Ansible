@@ -1,1 +1,23 @@
+Here is a summary of the last 40 minutes of the session:
 
+The session was a Terraform knowledge transfer (KT) where Vikas from CloudDevOpsHub conducted a question-and-answer style review with the participants. The key topics covered were:
+
+Terraform Workflow: Ravi explained the steps involved in running Terraform, including writing code, running terraform init, terraform validate, terraform plan, and terraform apply, followed by checking outputs and verifying deployed resources like load balancers, auto-scaling, and RDS.
+
+Terraform State File: Narendra Kumar Sharma explained that the state file tracks all infrastructure activity. Vikas added that storing the state file locally causes version management issues, so companies move it to S3 for versioning and remote backend support. Team collaboration is managed using state file locking.
+
+Updating Resources Without Downtime: Rajvaibhav explained the use of Terraform lifecycle with the "create before destroy" option, which creates a new resource before destroying the old one, avoiding downtime.
+
+Handling Errors in Terraform: Mithun Kumar discussed identifying errors from the terraform plan output, finding the specific file and line number, and fixing it. Vikas shared a real example where a hardcoded AMI ID caused failures and was fixed by making it a variable.
+
+Importing Existing Infrastructure: Amitkumar explained using the terraform import command to bring existing resources into the state file.
+
+Managing Multiple Environments: Workspaces were discussed as a way to maintain separate state files for dev, QA, and production environments. Separate variable files per environment were also mentioned.
+
+Handling Sensitive Data: Rajvaibhav explained using sensitivity equal to true in Terraform to mask sensitive values in pipeline logs. Storing secrets in external secret managers was also discussed.
+
+Optimizing Terraform Performance: Mithun Kumar and Shankar suggested using parallelism to speed up resource creation, while also being careful about resource dependencies.
+
+Code Organization: Using modules, separate directory structures, and reusable components were highlighted as best practices for organizing Terraform code.
+
+Multi-Account Management: Vikas briefly explained how different AWS accounts can be managed using provider aliases in Terraform.
