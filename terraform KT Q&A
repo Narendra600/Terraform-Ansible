@@ -21,3 +21,37 @@ Optimizing Terraform Performance: Mithun Kumar and Shankar suggested using paral
 Code Organization: Using modules, separate directory structures, and reusable components were highlighted as best practices for organizing Terraform code.
 
 Multi-Account Management: Vikas briefly explained how different AWS accounts can be managed using provider aliases in Terraform.
+
+
+
+Here are the key Q&A from the session in short:
+
+Q1: How does Terraform work?
+A: Write HCL code, run terraform init, terraform validate, terraform plan, terraform apply, then verify output and test infrastructure.
+
+Q2: What is Terraform state file and why is it important?
+A: It tracks all created resources. Stored locally can cause version issues, so it is moved to S3 backend for versioning and team collaboration with locking enabled.
+
+Q3: How to update Terraform resource without downtime?
+A: Use lifecycle policy with "create_before_destroy = true" so new resource is created first, then old one is destroyed.
+
+Q4: How do you handle errors in Terraform?
+A: Run terraform plan to identify errors by line number, fix the issue in config files, and re-execute. Example: hard-coded AMI changed by AWS was fixed by variablizing the AMI.
+
+Q5: How to import existing infrastructure into Terraform?
+A: Use terraform import command to update the state file with existing resources.
+
+Q6: How to manage multiple environments?
+A: Use Terraform workspaces with separate state files and backends for dev, QA, and production. Switch workspaces as needed.
+
+Q7: How to optimize Terraform execution speed?
+A: Use parallelism to run multiple resources simultaneously. Avoid unnecessary dependencies to speed up execution.
+
+Q8: How to manage sensitive data in Terraform?
+A: Use sensitivity = true property so secrets are masked in output. Store secrets in external secret managers like AWS Secrets Manager or Vault.
+
+Q9: How to rename an EC2 without destroying it?
+A: Use Terraform move command to rename resource without destroying existing infrastructure.
+
+Q10: How to manage large Terraform codebases?
+A: Use reusable modules, separate variable files for environments, and maintain organized directory structure with provider, variables, and resource files.
