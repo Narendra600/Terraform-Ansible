@@ -1,1 +1,8 @@
-
+Step 1. Install the required software
+You need these four things:
+Software	          Purpose
+VS Code	            Write Terraform code
+Terraform	          Create AWS infrastructure
+AWS CLI	            Connect to AWS
+AWS Account	        Host the EC2 instance
+https://code.visualstudio.com/thank-you?dv=win64user&build=stable
