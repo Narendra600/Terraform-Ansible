@@ -1,0 +1,29 @@
+Narendra@DESKTOP-OS0PKB6 UCRT64 /c/terraform-ec2/terraformcode/createuser (main)
+$ history
+    1  aws configure
+AWS Access Key ID [****************OMDI]:
+AWS Secret Access Key [****************XN9b]:
+Default region name [ap-south-1]:
+Default output format [json]:
+
+Narendra@DESKTOP-OS0PKB6 UCRT64 /c/terraform-ec2
+$ git clone https://github.com/DevSecOpsG/terraformcode.git
+Cloning into 'terraformcode'...
+remote: Enumerating objects: 73, done.
+remote: Counting objects: 100% (27/27), done.
+remote: Compressing objects: 100% (12/12), done.
+remote: Total 73 (delta 21), reused 15 (delta 15), pack-reused 46 (from 1)
+Receiving objects: 100% (73/73), done.
+Resolving deltas: 100% (23/23), done.
+
+    
+    3  terraform init
+    4  cd terraform-ec2
+    5  ls
+    6  cd terraformcode
+    7  ls
+    8  cd createuser
+    9  terraform init
+   10  terraform plan
+   11  terraform apply
+   12  history
