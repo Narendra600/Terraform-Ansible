@@ -1,0 +1,27 @@
+ 1  aws configure
+    2  git clone https://github.com/DevSecOpsG/terraformcode.git
+    3  terraform init
+    4  cd terraform-ec2
+    5  ls
+    6  cd terraformcode
+    7  ls
+    8  cd createuser
+    9  terraform init
+   10  terraform plan
+   11  terraform apply
+   12  history
+   13  clear
+   14  aws configure
+   15  cd ..
+   16  ls
+   17  cd rc2
+   18  cd ec2
+   19  terrraform init
+   20  terraform init
+   21  terraform plan
+   22  terraform apply
+   23  terraform plan
+   24  terrafor apply
+   25  terraform plan
+   26  terraform apply
+   27  history
